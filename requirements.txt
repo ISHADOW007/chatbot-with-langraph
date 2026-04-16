@@ -1,0 +1,48 @@
+# FastAPI
+fastapi==0.116.1
+uvicorn==0.35.0
+
+# Pydantic (MCP + FastAPI compatible)
+pydantic>=2.11.7
+pydantic-core>=2.23.0
+
+# LangChain + LangGraph
+langchain==0.3.27
+langchain-community==0.3.27
+langchain-core==0.3.72
+langchain-openai==0.3.28
+langchain-text-splitters==0.3.9
+
+langgraph==0.6.1
+langgraph-checkpoint==2.1.1
+langgraph-checkpoint-postgres
+langgraph-checkpoint-sqlite==2.0.11
+langgraph-prebuilt==0.6.1
+
+# MCP
+fastmcp
+mcp
+
+# OpenAI
+openai==1.98.0
+
+# Database
+psycopg[binary,pool]
+
+# 🔥 CRITICAL COMPILED DEPENDENCIES (WINDOWS SAFE)
+zstandard==0.23.0
+tiktoken==0.7.0
+regex==2024.11.6
+ormsgpack>=1.10.0
+xxhash>=3.5.0
+jiter>=0.5.0
+
+# Utilities
+python-dotenv==1.1.1
+python-multipart==0.0.20
+requests==2.32.4
+
+# RAG / Tools
+duckduckgo-search==6.3.7
+faiss-cpu==1.11.0.post1
+pypdf==5.9.0
